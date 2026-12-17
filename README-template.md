@@ -16,13 +16,12 @@ As shown below, the mean stars for Minnesota (urban and rural) and Nevada (urban
 So - when I found that Minnesota did not appear to be ranked a lot higher, then I pivoted my focus to see if urbanicity (urban vs rural) is related to a difference in mean_overall_stars.  See my permutation test in my Jupyter notebook **Permutation Test: Urban vs Rural ZCTA Mean Stars** - I did find the permutation results to show that there is a small but significant difference when comparing mean_overall_stars between USA urban zip codes vs rural zip codes.
 
  	 	
-State	Urbanicity	Rated ZCTAs	Mean stars
-
-MN	urban	12	3.98
-MN  rural	275	4.39
-
-NV	urban	5	4.01
-NV  rural	26	3.91
+| State | Urbanicity | Rated ZCTAs | Mean stars |
+|---|---|---:|---:|
+| MN | urban | 12 | 3.98 |
+| MN | rural | 275 | 4.39 |
+| NV | urban | 5 | 4.01 |
+| NV | rural | 26 | 3.91 |
 
 ## 3. Data Description
 
