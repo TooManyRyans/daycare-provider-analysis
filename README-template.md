@@ -73,7 +73,7 @@ Describe your data source(s):
 
 5. **Name your confirmation bias.** What did you want to find, and where might that desire have shaped a choice — which test, which subset, which framing? What evidence would have changed your mind?
 
-    I wanted to find that Urban Minnesota (where I've now lived for 15 years) has higher daycare quality scores than Rural Nevada (where I grew up).  To mitigate this bias, I decided to compare zip code daycare rating scores by urbanicity to review actual data including differences in values of different states' mean overall scores.
+    I wanted to find that Urban Minnesota (where I've now lived for 15 years) has higher daycare quality scores than Rural Nevada (where I grew up).  To mitigate this bias, I decided to compare zip code daycare rating scores by urbanicity to review actual data including differences in each states' mean overall scores.
 
 ## 5. Methods
 
