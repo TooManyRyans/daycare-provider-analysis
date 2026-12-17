@@ -73,7 +73,7 @@ Describe your data source(s):
 
 5. **Name your confirmation bias.** What did you want to find, and where might that desire have shaped a choice — which test, which subset, which framing? What evidence would have changed your mind?
 
-    I wanted to find that Urban Minnesota (where I've now lived for 15 years) has higher daycare quality scores than Rural Nevada (where I grew up).  To mitigate this bias, I decided to compare zip code daycare rating scores by urbanicity to review actual data including differences in each states' mean overall scores.  I did find evidence that changed my mind: using a permutation test to shuffle urbanicity labels, I did find a low enough p-value to suggest statistical significance, but looking at the chart and using my own subjective judgment, I don't a strong enough difference that would make me think of rural and urban star scores as meaningfully different.
+    I wanted to find that Urban Minnesota (where I've now lived for 15 years) has higher daycare quality scores than Rural Nevada (where I grew up).  To mitigate this bias, I decided to compare zip code daycare rating scores by urbanicity to review actual data including differences in each states' mean overall scores.  I did find evidence that changed my mind: using a permutation test to shuffle urbanicity labels, I did find a low enough p-value to suggest statistical significance, but looking at the chart and using my own subjective judgment, I don't feel there's really a strong enough difference that would make me think of rural and urban star scores as meaningfully different.
 
 ## 5. Methods
 
