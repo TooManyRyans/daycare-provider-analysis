@@ -68,7 +68,7 @@ Describe your data source(s):
     *Real-world number: Children under age 5 in Tennessee (Us Census Bureau's 2025 American Community Survey DP05)*: 410,000
         Link to survey URL: https://data.census.gov/table/ACSDP1Y2025.DP05?g=040XX00US47
 
-[410,000 little children] divided by [8,000 daycare providers] = **51 kids per provider** (larger daycares might be able to handle this number of children, but many smaller providers such as in-home daycares exist.  8,033 is probably too small to serve the whole state, but this may be explainable or understandable if not every single daycare center is tracked by Childery.)
+[410,000 little children] divided by [8,000 daycare providers] = **51 kids per provider** (larger daycares might be able to handle this number of children, but many smaller providers such as in-home daycares exist.  8,033 is probably too few daycare providers to serve the whole state, but this may be explainable or understandable if not every single daycare center is tracked by Childery.)
 
 
 5. **Name your confirmation bias.** What did you want to find, and where might that desire have shaped a choice — which test, which subset, which framing? What evidence would have changed your mind?
