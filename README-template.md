@@ -13,7 +13,7 @@ Null hypothesis: Urbanicity labels are unrelated to daycare quality scores (mean
 **Findings:**
 As shown below, the mean stars for Minnesota (urban and rural) and Nevada (urban and rural) are each near 4 (and on a 5 point scale, I would consider anything less than half-a-point to be practically similar)
 
-So - when I found that Minnesota did not appear to be ranked a lot higher, then I pivoted my focus to see if urbanicity (urban vs rural) is related to a difference in mean_overall_stars.  See my permutation test in my Jupyter notebook **Permutation Test: Urban vs Rural ZCTA Mean Stars** - I did find the permutation results to show that there is a small but significant difference when comparing mean_overall_stars between USA urban zip codes vs rural zip codes.
+So - when I found that Minnesota's rankings were still within a half-point or less of Nevada's rankings, then I pivoted my focus to see if urbanicity (urban vs rural) is related to a difference in mean_overall_stars.  See my permutation test in my Jupyter notebook **Permutation Test: Urban vs Rural ZCTA Mean Stars** - I did find the permutation results to show that there is a small but significant difference when comparing mean_overall_stars between USA urban zip codes vs rural zip codes.
 
  	 	
 | State | Urbanicity | Rated ZCTAs | Mean stars |
